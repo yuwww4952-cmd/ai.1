@@ -1,0 +1,6 @@
+{
+  "name": "숲속 두더지 잡기",
+  "description": "30초 동안 9개의 숲속 구멍에서 0.8초마다 나오는 두더지를 잡고 최고점수와 TOP 3 랭킹을 브라우저에 저장하는 단일 index.html 웹 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
